@@ -14,6 +14,14 @@
       },
       "homepage": "https://github.com/crombieman/undercurrent-cortex",
       "license": "MIT"
+    },
+    {
+      "name": "dev-kit",
+      "source": {
+        "source": "github",
+        "repo": "crombieman/dev-kit"
+      },
+      "description": "Guard hooks for shell and file-edit slips, and a debugging skill."
     }
   ]
 }
